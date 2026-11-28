@@ -1,0 +1,107 @@
+{
+  "app_version": "1.0.0",
+  "maps": {
+    "HAVEN": {
+      "comp": ["Omen", "Sova", "Breach", "Cypher", "Neon"],
+      "off_angles": [
+        {"site": "A", "spot": "A Short Box Boost", "x": 74, "y": 34, "type": "crossfire"},
+        {"site": "C", "spot": "C Logs Off-Angle", "x": 20, "y": 38, "type": "one-and-done"},
+        {"site": "MID", "spot": "Garage Window Jiggle", "x": 49, "y": 52, "type": "info"}
+      ],
+      "lineups": {
+        "Sova": [
+          {"title": "A Site God Recon (From A Lobby)", "yt_id": "2c8V62J5P4w", "tag": "EXEC"},
+          {"title": "C Site Back-Site Shock", "yt_id": "9fZ2kR1L8xQ", "tag": "POST"}
+        ],
+        "Omen": [
+          {"title": "A Heaven + Short One-Way", "yt_id": "7hM3nK9P2vA", "tag": "DEF"}
+        ],
+        "DEFAULT": [
+          {"title": "Haven Pro Off-Angles & Setups", "yt_id": "4xL9mP2Q8wE", "tag": "META"}
+        ]
+      }
+    },
+    "CORRODE": {
+      "comp": ["Viper", "Omen", "Fade", "Cypher", "Raze"],
+      "off_angles": [
+        {"site": "A", "spot": "A Industrial Catwalk", "x": 76, "y": 30, "type": "elevation"},
+        {"site": "B", "spot": "B Shallow Water Pillar", "x": 26, "y": 38, "type": "crossfire"},
+        {"site": "MID", "spot": "A-Link Tight Cubby", "x": 51, "y": 49, "type": "one-and-done"}
+      ],
+      "lineups": {
+        "DEFAULT": [
+          {"title": "Corrode S-Tier Defender Off-Angles", "yt_id": "5kP8mN2R7vX", "tag": "DEF"}
+        ]
+      }
+    },
+    "BIND": {
+      "comp": ["Brimstone", "Viper", "Skye", "Gekko", "Raze"],
+      "off_angles": [
+        {"site": "A", "spot": "A Lamps U-Hall Tight", "x": 70, "y": 42, "type": "one-and-done"},
+        {"site": "B", "spot": "B Elbow Crouch Angle", "x": 24, "y": 32, "type": "crossfire"},
+        {"site": "A", "spot": "A Triple Box Headglitch", "x": 79, "y": 28, "type": "hold"}
+      ],
+      "lineups": {
+        "Brimstone": [
+          {"title": "A Default Molly from A Short", "yt_id": "8mN4pL9K3wR", "tag": "POST"},
+          {"title": "B Default Molly from B Long", "yt_id": "3vB7xQ2M9nP", "tag": "POST"}
+        ],
+        "DEFAULT": [
+          {"title": "Bind Unreadable Defender Angles", "yt_id": "6zC9vB4N1mK", "tag": "DEF"}
+        ]
+      }
+    },
+    "SUNSET": {
+      "comp": ["Omen", "Sova", "Breach", "Cypher", "Neon"],
+      "off_angles": [
+        {"site": "A", "spot": "A Elbow Deep Box", "x": 75, "y": 44, "type": "one-and-done"},
+        {"site": "B", "spot": "B Boba Stairs Headglitch", "x": 24, "y": 36, "type": "crossfire"},
+        {"site": "MID", "spot": "Mid Tiles Pillar Jiggle", "x": 50, "y": 50, "type": "info"}
+      ],
+      "lineups": {
+        "DEFAULT": [
+          {"title": "Sunset Cypher Trips & Off-Angles", "yt_id": "1qW2eR3tY4u", "tag": "DEF"}
+        ]
+      }
+    },
+    "ABYSS": {
+      "comp": ["Omen", "Astra", "Sova", "Cypher", "Jett"],
+      "off_angles": [
+        {"site": "A", "spot": "A Bridge Drop Ledge", "x": 76, "y": 33, "type": "elevation"},
+        {"site": "B", "spot": "B Danger Box Off-Angle", "x": 24, "y": 30, "type": "one-and-done"},
+        {"site": "MID", "spot": "Mid Library Catwalk", "x": 49, "y": 46, "type": "crossfire"}
+      ],
+      "lineups": {
+        "DEFAULT": [
+          {"title": "Abyss Vertical Off-Angles Guide", "yt_id": "9oP8iU7yT6r", "tag": "DEF"}
+        ]
+      }
+    },
+    "LOTUS": {
+      "comp": ["Omen", "Viper", "Fade", "Killjoy", "Raze"],
+      "off_angles": [
+        {"site": "A", "spot": "A Stairs Pillar Crossfire", "x": 78, "y": 38, "type": "crossfire"},
+        {"site": "B", "spot": "B Upper Drop Ledge", "x": 50, "y": 34, "type": "elevation"},
+        {"site": "C", "spot": "C Waterfall Tight Angle", "x": 20, "y": 35, "type": "one-and-done"}
+      ],
+      "lineups": {
+        "DEFAULT": [
+          {"title": "Lotus Defender Setups & Angles", "yt_id": "5tG6yH7uJ8i", "tag": "DEF"}
+        ]
+      }
+    },
+    "SUMMIT": {
+      "comp": ["Omen", "Fade", "Breach", "Vyse", "Waylay"],
+      "off_angles": [
+        {"site": "A", "spot": "A Drop-Wall Window Peek", "x": 74, "y": 36, "type": "info"},
+        {"site": "B", "spot": "B Switch Node Crossfire", "x": 26, "y": 38, "type": "crossfire"},
+        {"site": "MID", "spot": "Mid Sealable Chokepoint", "x": 50, "y": 48, "type": "one-and-done"}
+      ],
+      "lineups": {
+        "DEFAULT": [
+          {"title": "Summit Drop-Wall Tricks & Angles", "yt_id": "3eD4rF5tG6y", "tag": "DEF"}
+        ]
+      }
+    }
+  }
+}
